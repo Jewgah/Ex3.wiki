@@ -18,7 +18,7 @@ G_30000_240000_0.Json
 
 
 ## Each Algorithm will be execute on each following platform :
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/262px-Python_logo_and_wordmark.svg.png)   ![](https://networkx.org/_static/networkx_logo.svg)   ![](https://upload.wikimedia.org/wikipedia/fr/thumb/2/2e/Java_Logo.svg/262px-Java_Logo.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/262px-Python_logo_and_wordmark.svg.png)   ![](https://networkx.org/_static/networkx_logo.svg)   ![](https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg)
 
 # There's all the Statistic for each Graph :
 

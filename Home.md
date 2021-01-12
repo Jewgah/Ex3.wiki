@@ -1,23 +1,19 @@
-Wiki Ex3 OOP
-Jordan Perez & Nath Benichou 
+# Wiki Ex3 OOP
+**Jordan Perez & Nath Benichou**
 
-# Performance figures:
-## Here we execute the two algorithm  : ShortestPath & Connected_components for different graph :
+# Performances:
+## Runtime results for ShortestPath & Connected_Components on different given graphs :
 
-G_10_80_0.Json
-
-G_100_800_0.Json
-
-G_1000_8000_0.Json
-
-G_10000_80000_0.Json
-
-G_20000_160000_0.Json
-
-G_30000_240000_0.Json
+### Structure of Graph
+**G_10_80_0.Json** is a Graph with 10 nodes and 80 edges
 
 
 # There's all the Statistic for each Graph :
+
+
+## AVERAGE:
+
+![](https://zupimages.net/up/21/02/btpe.gif)
 
 ## G_10_80_0 :
 
@@ -43,10 +39,6 @@ G_30000_240000_0.Json
 ## G_30000_240000_0 :
 
 ![](https://zupimages.net/up/21/02/ln6c.gif)
-
-## AVERAGE:
-
-![](https://zupimages.net/up/21/02/btpe.gif)
 
 
 ## Each Algorithm will be execute on each following platform :

@@ -30,6 +30,23 @@ G_30000_240000_0.Json
 
 ![](https://zupimages.net/up/21/02/gwtj.gif)
 
+## G_1000_8000_0 :
+
+![](https://zupimages.net/up/21/02/cbst.gif)
+
+## G_10000_80000_0 :
+
+![](https://zupimages.net/up/21/02/ip6h.gif)
 
 
+## G_20000_160000_0 :
 
+![](https://zupimages.net/up/21/02/mmxv.gif)
+
+## G_30000_240000_0 :
+
+![](https://zupimages.net/up/21/02/ln6c.gif)
+
+## AVERAGE:
+
+![](https://zupimages.net/up/21/02/btpe.gif)

@@ -17,9 +17,6 @@ G_20000_160000_0.Json
 G_30000_240000_0.Json
 
 
-## Each Algorithm will be execute on each following platform :
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/262px-Python_logo_and_wordmark.svg.png)   ![](https://networkx.org/_static/networkx_logo.svg)   ![](https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg)
-
 # There's all the Statistic for each Graph :
 
 ## G_10_80_0 :
@@ -50,3 +47,7 @@ G_30000_240000_0.Json
 ## AVERAGE:
 
 ![](https://zupimages.net/up/21/02/btpe.gif)
+
+
+## Each Algorithm will be execute on each following platform :
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/262px-Python_logo_and_wordmark.svg.png)   ![](https://networkx.org/_static/networkx_logo.svg)   ![](https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg)

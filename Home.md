@@ -22,8 +22,13 @@ G_30000_240000_0.Json
 
 # There's all the Statistic for each Graph :
 
+## G_10_80_0 :
 
+![](https://zupimages.net/up/21/02/ynfj.gif)
 
+## G_100_800_0 :
+
+![](https://zupimages.net/up/21/02/gwtj.gif)
 
 
 

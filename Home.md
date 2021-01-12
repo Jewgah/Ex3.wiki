@@ -1,12 +1,11 @@
 # Wiki Ex3 OOP
 **Jordan Perez & Nath Benichou**
 
-https://github.com/Jewgah
-
-https://github.com/Golem97
-
 # Performances:
 ## Runtime results for ShortestPath & Connected_Components on different given graphs :
+- **Processor:** Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz  1,80 Ghz
+- **(RAM):** 8,00 Go
+- **System:** Windows 10 64 bits
 
 ### Structure of Graph
 **G_10_80_0.Json** is a Graph with 10 nodes and 80 edges
